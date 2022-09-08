@@ -46,6 +46,7 @@ listas onde você poderá postar sua vaga:
 - [Vagas para desenvolvedores iOS e OSX](https://github.com/CocoaHeadsBrasil/vagas)
 - [Vagas para desenvolvedores Front-end](https://github.com/frontendbr/vagas)
 - [Vagas pra desenvolvedores Stone Pagamentos](https://github.com/stone-pagamentos/vagas)
+- [Vagas para desenvolvedores Kotlin](https://github.com/kotlin-br/vagas)
 
 ## Licença
 
